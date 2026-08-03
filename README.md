@@ -84,3 +84,163 @@ Currently, I'm focused on creating the **AgentForge** ecosystem—an initiative 
 </p>
 
 </div>
+
+---
+
+# 🌌 AgentForge Ecosystem
+
+> **An ecosystem of intelligent AI systems designed to think, reason, and automate real-world tasks.**
+
+```text
+                     🌌 AGENTFORGE
+                          │
+        ┌─────────────────┼──────────────────┐
+        │                 │                  │
+        │                 │                  │
+    🛡 SafeGen AI      🤖 ASTRA         🚀 NOVA Agent
+        │                 │                  │
+        │                 │                  │
+ AI Evaluation      AI Companion      Autonomous Agent
+ Prompt Repair      Voice Assistant   Multi-Agent System
+ LLM Safety         Memory            Planning
+ Explainability     AI Chat           Task Automation
+
+                          │
+
+                 💰 SplitSage AI
+
+                 AI Expense Intelligence
+                 OCR + Analytics + Insights
+```
+
+### 🚀 Future Expansion
+
+- 🌐 Browser Agent
+- 📚 Research Agent
+- 📧 Email Agent
+- 🧠 Memory Engine
+- 👁 Vision Agent
+- 🖥 AgentOS
+- ⚡ Agent SDK
+- 🔬 AI Playground
+
+---
+
+# 🚀 Featured Projects
+
+## 🛡 SafeGen AI *(Flagship Project)*
+
+> **An AI-powered Meta-AI system that evaluates, explains, and improves LLM responses using a Generate → Judge → Repair architecture.**
+
+**Tech Stack**
+
+`Python` `FastAPI` `LLMs` `Prompt Engineering` `Evaluation` `Groq API`
+
+**Features**
+
+- 🧠 LLM Response Evaluation
+- 🔍 AI Output Analysis
+- 🛠 Automatic Response Repair
+- 📊 Explainable AI
+- ⚡ Generate → Judge → Repair Pipeline
+
+**Status**
+
+🚧 Currently Building
+
+---
+
+## 🤖 ASTRA
+
+> **A personal AI desktop companion designed for voice interaction, intelligent conversations, and task automation.**
+
+**Tech Stack**
+
+`Python` `Whisper` `Ollama` `PySide6`
+
+**Features**
+
+- 🎙 Voice Assistant
+- 🧠 AI Conversations
+- 🔊 Speech Recognition
+- 🖥 Desktop AI
+- ⚡ Intelligent Automation
+
+**Status**
+
+🚧 Active Development
+
+---
+
+## 💰 SplitSage AI
+
+> **An AI-powered expense management platform with OCR, analytics, and intelligent financial insights.**
+
+**Tech Stack**
+
+`Next.js` `Express.js` `PostgreSQL` `Prisma` `OCR` `Groq AI`
+
+**Features**
+
+- 💸 Expense Tracking
+- 📷 Receipt OCR
+- 📊 AI Insights
+- 👥 Group Expense Management
+- 📈 Smart Analytics
+
+**Status**
+
+✅ MVP Completed
+
+---
+
+## 🚀 NOVA Agent
+
+> **A next-generation autonomous AI Agent capable of planning, reasoning, and executing complex workflows.**
+
+**Tech Stack**
+
+`Python` `LangGraph` `CrewAI` `LLMs`
+
+**Status**
+
+🧠 Planning Phase
+---
+
+# 🗺️ AI Systems Engineer Roadmap
+
+> *"Every project is one step closer to building an AI Operating System powered by intelligent agents."*
+
+| Domain | Status |
+|---------|:------:|
+| 🐍 Python | ✅ Completed |
+| ☕ Java | ✅ Completed |
+| 🌐 Web Development | ✅ Completed |
+| 🗄️ Databases | ✅ Completed |
+| 🤖 Machine Learning | ✅ Completed |
+| 🧠 Deep Learning | 🟡 Learning |
+| 💬 Large Language Models (LLMs) | ✅ Completed |
+| ✍️ Prompt Engineering | ✅ Completed |
+| 🔍 Retrieval-Augmented Generation (RAG) | 🟡 Learning |
+| 🤖 AI Agents | 🟡 Building |
+| 🕸️ LangGraph | 🟡 Learning |
+| 👥 CrewAI | 🟡 Learning |
+| 🔗 MCP (Model Context Protocol) | 🔜 Planned |
+| ☁️ Cloud Deployment | 🔜 Planned |
+| ⚙️ AI System Design | 🚀 In Progress |
+| 🌌 AI Operating System | 🎯 Vision |
+
+---
+
+## 🎯 Current Mission
+
+```text
+2026
+│
+├── Build AI Agents
+├── Master LangGraph
+├── Learn MCP
+├── Open Source Contributions
+├── Publish Technical Blogs
+└── Build AgentForge Ecosystem
+```
