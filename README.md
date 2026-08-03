@@ -31,3 +31,15 @@ Building intelligent AI-powered applications while exploring the future of AI th
 # 🤖 Welcome to AgentForge
 
 > **Building AI Agents that think, reason, and automate tasks.**
+
+## 👨‍💻 About Me
+
+I'm **Shivam Chaudhari**, an aspiring **AI Systems Engineer** passionate about designing intelligent systems that solve real-world problems.
+
+I enjoy building AI-powered applications by combining **Machine Learning**, **Large Language Models (LLMs)**, **AI Agents**, and **Full-Stack Development**.
+
+Currently, I'm focused on creating the **AgentForge** ecosystem—an initiative to develop autonomous AI agents that can reason, collaborate, and automate complex tasks.
+
+### 💡 My Philosophy
+
+> **I believe AI should work alongside humans—not replace them. My goal is to build intelligent systems that enhance productivity, creativity, and decision-making.**
