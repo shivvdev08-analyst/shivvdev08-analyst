@@ -43,3 +43,44 @@ Currently, I'm focused on creating the **AgentForge** ecosystem—an initiative 
 ### 💡 My Philosophy
 
 > **I believe AI should work alongside humans—not replace them. My goal is to build intelligent systems that enhance productivity, creativity, and decision-making.**
+## 🛠️ Tech Stack
+
+<div align="center">
+
+### 💻 Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,mysql" />
+</p>
+
+### 🤖 AI & Machine Learning
+
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow" />
+</p>
+
+<p>
+
+🧠 **LLMs** • **Generative AI** • **Prompt Engineering** • **RAG** • **LangChain** • **LangGraph** • **CrewAI** • **Ollama** • **Hugging Face** • **OpenAI API** • **Groq API**
+
+</p>
+
+### ⚙️ Frameworks
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,django,fastapi" />
+</p>
+
+### 🗄️ Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite" />
+</p>
+
+### 🛠️ Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,postman" />
+</p>
+
+</div>
