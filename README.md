@@ -1,4 +1,8 @@
-<p align="center">   <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3500&pause=1000&color=00C2FF&center=true&vCenter=true&width=900&lines=AI+%26+Machine+Learning+Engineer;Full+Stack+AI+Developer;Building+Intelligent+AI+Systems;AI+Agents+%7C+LLMs+%7C+Machine+Learning;Welcome+to+AgentForge" alt="Typing SVG" /> </p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=28&duration=3500&pause=1000&color=00C2FF&center=true&vCenter=true&width=900&lines=AI+%26+Machine+Learning+Engineer;Full+Stack+AI+Developer;Building+Intelligent+AI+Systems;AI+Agents+%7C+LLMs+%7C+Machine+Learning;Welcome+to+AgentForge" alt="Typing SVG"/>
+</p>
+
+<h1 align="center">Hi 👋, I'm Shivam Chaudhari</h1>
 
 <h3 align="center">
 AI & Machine Learning Engineer | Full Stack AI Developer
@@ -9,11 +13,21 @@ Building intelligent AI-powered applications while exploring the future of AI th
 </p>
 
 <p align="center">
-🚀 Specializing in AI Agents • LLMs • Machine Learning • Intelligent Automation
+<a href="https://www.linkedin.com/in/shivam-chaudhari-30a5ba3a8/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:shivv.dev08@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/shivvdev08-analyst">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 </p>
 
 ---
 
-## 🤖 Welcome to AgentForge
+# 🤖 Welcome to AgentForge
 
 > **Building AI Agents that think, reason, and automate tasks.**
